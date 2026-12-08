@@ -1,45 +1,44 @@
-## Dharani Sree Gandra
+### Dharani Sree Gandra
 
-**MSc Statistics and Data Science, University of Strathclyde (Glasgow)**
+MSc Statistics and Data Science student at the University of Strathclyde, Glasgow. I submitted my dissertation in December 2026.
 
-I build statistical and machine-learning models in R and Python, and I care most about whether a model's reported performance will hold up on new data.
+I build statistical and machine-learning models in **R** and **Python**. I care about whether a model's reported performance will hold up on new data: leakage-free validation, honest baselines, and clear limitations.
 
-My MSc dissertation modelled the global distribution of marine phytoplankton species. It found that ordinary random cross-validation overstated predictive performance (AUC by up to 0.29) compared with spatially independent validation.
+I'm looking for graduate roles in **data science, statistics and analytics** in the UK. I'm particularly interested in applications in finance, energy and consulting.
 
-I'm looking for **graduate and entry-level roles in data science, statistics, machine learning and analytics in the UK**.
+---
 
-### Featured projects
+#### Selected projects
 
-| Project | What it shows | Tools |
-|---|---|---|
-| [Phytoplankton diversity modelling](https://github.com/dharani-stats/phytoplankton-diversity-modelling) | MSc dissertation: two-part (hurdle) species models, five model types compared, spatial cross-validation, ALE interpretation and sensitivity analyses on 8,646 global samples | R, tidymodels, ranger, xgboost, DALEX, renv |
-| [RNN vs LSTM portfolio robustness](https://github.com/dharani-stats/rnn-lstm-portfolio-robustness) | Multi-asset return forecasting, softmax portfolios, and noise and COVID stress tests of model stability | Python, TensorFlow/Keras, pandas, yfinance |
-| [Song popularity stacked ensemble](https://github.com/dharani-stats/spotify-popularity-ensemble) | Data cleaning, a formal missing-data analysis (MCAR rejected), MICE imputation, and a tuned four-model stacked ensemble | R, tidymodels, stacks, mice |
-| [Neural networks in Keras](https://github.com/dharani-stats/neural-networks-from-scratch-keras) | Nonlinear regression evaluated against a known noise floor, and Fashion-MNIST classification with error analysis | Python, TensorFlow/Keras |
+| Project | What it shows |
+|---|---|
+| [**RNN vs LSTM portfolio robustness**](https://github.com/dharani-stats/rnn-lstm-portfolio-robustness) | Recurrent networks for multi-asset return forecasting, evaluated against simple benchmarks with transaction costs, multiple seeds and noise stress tests. Python, TensorFlow. |
+| [**Song popularity: leakage-corrected ensemble**](https://github.com/dharani-stats/spotify-popularity-ensemble) | A missing-data analysis and a stacked ensemble. The project then finds and corrects two sources of train–test leakage in the original coursework design. R, tidymodels. |
+| [**Keras neural network experiments**](https://github.com/dharani-stats/keras-neural-network-experiments) | Neural networks evaluated against a known noise floor and simple baselines, with a CNN comparison on Fashion-MNIST. Python, Keras. |
 
-### Technical skills
+My MSc dissertation applied two-part machine-learning models, with spatially grouped validation, to the global distribution of marine diatom species. Its repository will be published once assessment is complete.
+
+#### Technical skills
 
 - **Statistics:**
-  - regression
-  - generalised and mixed models
+  - regression and generalised linear models
+  - mixed models
   - hypothesis testing
   - missing-data methods (MICE, Rubin's rules)
   - bootstrap
-  - rarefaction and diversity indices
+  - diversity indices
 - **Machine learning:**
   - random forests and gradient boosting
   - SVM, elastic net, k-NN
   - stacked ensembles
-  - neural networks (MLP, RNN, LSTM)
+  - neural networks (MLP, CNN, RNN, LSTM)
   - hyperparameter tuning
-  - spatial and grouped cross-validation
-  - calibration
-- **Interpretation:** permutation importance, partial dependence, accumulated local effects (ALE)
-- **Programming:** R (tidyverse, tidymodels, Shiny), Python (pandas, NumPy, scikit-learn, TensorFlow/Keras, matplotlib), SAS (basic)
-- **Reproducibility:** renv, Git, documented pipelines, checksums and run logs
+  - grouped and spatial cross-validation
+  - model calibration and interpretation (permutation importance, PDP, ALE)
+- **Programming:** R (tidyverse, tidymodels, Shiny), Python (pandas, NumPy, scikit-learn, TensorFlow/Keras, matplotlib)
+- **Reproducibility:** Git, renv, unit tests (testthat, pytest), GitHub Actions
 
-<!-- Optional: add a 'Currently learning' line here once a project is under way (for example SQL or model deployment). -->
+#### Contact
 
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/dharani-sree-gandra-0501md)
+<!-- VERIFY before publishing: the GitHub profile and the CV currently show different LinkedIn URLs. -->
+[LinkedIn](https://www.linkedin.com/in/REPLACE-WITH-VERIFIED-URL)
