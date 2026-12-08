@@ -1,44 +1,42 @@
 ### Dharani Sree Gandra
 
-MSc Statistics and Data Science student at the University of Strathclyde, Glasgow. I submitted my dissertation in December 2026.
+MSc Statistics and Data Science student at the University of Strathclyde, Glasgow. I submitted my dissertation in December 2026, and my degree is expected in January 2027.
 
-I build statistical and machine-learning models in **R** and **Python**. I care about whether a model's reported performance will hold up on new data: leakage-free validation, honest baselines, and clear limitations.
+I work in **R** and **Python** on statistical modelling and machine learning. I'm most interested in whether a model's performance will hold up on new data, so I put weight on careful validation, simple baselines and clearly stated limitations.
 
 I'm looking for graduate roles in **data science, statistics and analytics** in the UK. I'm particularly interested in applications in finance, energy and consulting.
 
 ---
 
-#### Selected projects
+#### Projects
 
-| Project | What it shows |
+| Project | Summary |
 |---|---|
-| [**RNN vs LSTM portfolio robustness**](https://github.com/dharani-stats/rnn-lstm-portfolio-robustness) | Recurrent networks for multi-asset return forecasting, evaluated against simple benchmarks with transaction costs, multiple seeds and noise stress tests. Python, TensorFlow. |
-| [**Song popularity: leakage-corrected ensemble**](https://github.com/dharani-stats/spotify-popularity-ensemble) | A missing-data analysis and a stacked ensemble. The project then finds and corrects two sources of train–test leakage in the original coursework design. R, tidymodels. |
-| [**Keras neural network experiments**](https://github.com/dharani-stats/keras-neural-network-experiments) | Neural networks evaluated against a known noise floor and simple baselines, with a CNN comparison on Fashion-MNIST. Python, Keras. |
+| [**RNN vs LSTM portfolio study**](https://github.com/dharani-stats/rnn-lstm-portfolio-robustness) | Recurrent networks for 10-asset return forecasting, compared with equal-weight and momentum benchmarks after transaction costs, across five seeds and under input noise. *Python, TensorFlow* |
+| [**Song popularity ensemble**](https://github.com/dharani-stats/spotify-popularity-ensemble) | A missing-data analysis and a stacked ensemble, re-evaluated with a stricter split grouped by song name. *R, tidymodels* |
+| [**Keras neural network experiments**](https://github.com/dharani-stats/keras-neural-network-experiments) | Neural networks measured against a known noise floor and simple baselines, with an MLP vs CNN comparison on Fashion-MNIST. *Python, Keras* |
 
-My MSc dissertation applied two-part machine-learning models, with spatially grouped validation, to the global distribution of marine diatom species. Its repository will be published once assessment is complete.
+Each repository separates my original coursework from the work I added after assessment, and states where AI assistance was used.
 
-#### Technical skills
+#### Skills
 
 - **Statistics:**
-  - regression and generalised linear models
+  - regression and GLMs
   - mixed models
   - hypothesis testing
-  - missing-data methods (MICE, Rubin's rules)
+  - missing-data methods (MICE)
   - bootstrap
-  - diversity indices
 - **Machine learning:**
   - random forests and gradient boosting
-  - SVM, elastic net, k-NN
+  - SVM
+  - regularised regression
   - stacked ensembles
-  - neural networks (MLP, CNN, RNN, LSTM)
-  - hyperparameter tuning
+  - neural networks (MLP, CNN, LSTM)
   - grouped and spatial cross-validation
-  - model calibration and interpretation (permutation importance, PDP, ALE)
-- **Programming:** R (tidyverse, tidymodels, Shiny), Python (pandas, NumPy, scikit-learn, TensorFlow/Keras, matplotlib)
-- **Reproducibility:** Git, renv, unit tests (testthat, pytest), GitHub Actions
+  - model interpretation
+- **Tools:** R (tidyverse, tidymodels, Shiny), Python (pandas, NumPy, scikit-learn, TensorFlow/Keras), Git
+- **Currently learning:** SQL and Power BI
 
 #### Contact
 
-<!-- VERIFY before publishing: the GitHub profile and the CV currently show different LinkedIn URLs. -->
-[LinkedIn](https://www.linkedin.com/in/REPLACE-WITH-VERIFIED-URL)
+[LinkedIn](https://www.linkedin.com/in/dharani-sree-gandra-0501md)
